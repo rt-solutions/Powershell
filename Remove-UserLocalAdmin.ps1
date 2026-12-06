@@ -1,0 +1,1 @@
+$user = (Get-WmiObject -class Win32_ComputerSystem).Username;Remove-LocalGroupMember -Group "Administrators" -Member $user

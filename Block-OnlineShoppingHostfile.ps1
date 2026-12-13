@@ -25,7 +25,13 @@ $domains = @(
     "newegg.com",
     "www.newegg.com",
     "shopify.com",
-    "www.shopify.com"
+    "www.shopify.com",
+    "bathandbodyworks.com",
+    "www.bathandbodyworks.com",
+    "jcpenney.com",
+    "www.jcpenney.com",
+    "scheels.com",
+    "www.scheels.com"
 )
 
 foreach ($domain in $domains) {
